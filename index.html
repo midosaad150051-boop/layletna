@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4ef">
+<title>LAYLETNA | ليلتنا</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --rose:#c98287;
+  --pink:#e9c3bd;
+  --cream:#fff7f1;
+  --gold:#bd925b;
+  --brown:#684c43;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--brown);
+  font-family:'Cairo',sans-serif;
+}
+.hero {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:35px 20px;
+  background:
+    radial-gradient(ellipse at top,#f5d9d2,transparent 65%),
+    linear-gradient(145deg,#fff9f4,#f3ddd5);
+  position:relative;
+  overflow:hidden;
+}
+.hero:before,.hero:after {
+  content:"✿";
+  position:absolute;
+  color:#d5a49b;
+  font-size:100px;
+  opacity:.16;
+}
+.hero:before {top:30px;right:15px}
+.hero:after {bottom:25px;left:15px}
+.hero-content {max-width:550px;position:relative;z-index:1}
+.brand {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(38px,10vw,64px);
+  color:var(--gold);
+  letter-spacing:4px;
+  direction:ltr;
+}
+.ar-brand {font-size:30px;color:var(--rose);font-weight:600}
+.line {
+  width:100px;height:1px;
+  background:var(--gold);
+  margin:22px auto;
+}
+.eyebrow {letter-spacing:3px;font-size:12px;color:var(--gold)}
+h1 {font-size:35px;font-weight:500;margin:20px 0}
+.names {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(35px,9vw,55px);
+  color:#a96f69;
+  direction:ltr;
+}
+.subtitle {font-size:16px;line-height:2}
+.button {
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 30px;
+  background:var(--rose);
+  color:white;
+  border-radius:40px;
+  text-decoration:none;
+  box-shadow:0 8px 20px #c9828740;
+}
+section {padding:65px 20px;text-align:center}
+.section-title {
+  color:var(--gold);
+  font-family:'Playfair Display',serif;
+  font-size:29px;
+  direction:ltr;
+}
+.section-sub {font-size:14px;color:#987b70}
+.card {
+  max-width:520px;
+  margin:25px auto;
+  padding:28px 20px;
+  border:1px solid #e8d2c4;
+  border-radius:18px;
+  background:#fffaf6;
+  box-shadow:0 10px 30px #8c62520c;
+}
+.countdown {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+  direction:ltr;
+  margin-top:25px;
+}
+.countdown div {
+  background:#f6e7e1;
+  padding:15px 4px;
+  border-radius:12px;
+}
+.countdown strong {
+  display:block;
+  font-size:25px;
+  color:var(--rose);
+}
+.countdown span {font-size:11px}
+.details {line-height:2.2}
+.detail-icon {font-size:28px;color:var(--gold)}
+.location-link {
+  display:inline-block;
+  background:var(--rose);
+  color:white;
+  padding:10px 22px;
+  text-decoration:none;
+  border-radius:30px;
+  margin-top:12px;
+}
+.gallery {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  max-width:500px;
+  margin:25px auto;
+}
+.gallery div {
+  min-height:145px;
+  border-radius:15px;
+  background:linear-gradient(145deg,#f1d4cb,#fff5ec);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:38px;
+}
+.quote {font-size:19px;line-height:2;color:#a77c70}
+footer {
+  background:#f0dcd4;
+  padding:35px 15px;
+  text-align:center;
+  font-size:13px;
+}
+footer strong {
+  display:block;
+  font-family:'Playfair Display',serif;
+  font-size:27px;
+  direction:ltr;
+  color:var(--gold);
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="hero-content">
+  <div class="brand">LAYLETNA</div>
+  <div class="ar-brand">ليلتنا</div>
+  <div class="line"></div>
+  <div class="eyebrow">YOUR NIGHT. YOUR STORY.</div>
+  <h1>حكاية حب.. وبداية عمر</h1>
+  <p class="subtitle">بكل الحب والفرح، يسعدنا أن نشارككم أجمل لحظات حياتنا</p>
+  <div class="names">Omar & Sondos</div>
+  <p>نتشرف بوجودكم معنا في ليلتنا المميزة</p>
+  <a href="#invitation" class="button">اكتشفوا دعوتنا ♡</a>
+ </div>
+</header>
+
+<section id="invitation">
+ <div class="section-title">Save Our Date</div>
+ <p class="section-sub">موعدنا مع أجمل ليلة</p>
+ <div class="card">
+  <div class="names" style="font-size:30px">Omar & Sondos</div>
+  <div class="line"></div>
+  <h2>9 ديسمبر 2026</h2>
+  <p>الساعة 8 مساءً</p>
+  <div class="countdown">
+   <div><strong id="days">00</strong><span>أيام</span></div>
+   <div><strong id="hours">00</strong><span>ساعات</span></div>
+   <div><strong id="minutes">00</strong><span>دقائق</span></div>
+   <div><strong id="seconds">00</strong><span>ثواني</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="section-title">The Celebration</div>
+ <p class="section-sub">تفاصيل ليلتنا</p>
+ <div class="card details">
+  <div class="detail-icon">✧</div>
+  <h3>مكان الاحتفال</h3>
+  <p>ماونتن روز<br>أكتوبر، طريق الواحات</p>
+  <a class="location-link"
+   href="https://maps.app.goo.gl/dArzGrxhSSK53gsT8"
+   target="_blank">افتح الموقع على الخريطة ↗</a>
+ </div>
+</section>
+
+<section>
+ <div class="section-title">Our Moments</div>
+ <p class="section-sub">لحظات تستحق أن تُحكى</p>
+ <div class="gallery">
+  <div>♡</div><div>✿</div>
+  <div>✧</div><div>♡</div>
+ </div>
+ <p class="quote">"أجمل الحكايات هي التي نعيشها مع من نحب"</p>
+</section>
+
+<footer>
+ <strong>LAYLETNA</strong>
+ ليلتنا.. حكايتكم تبدأ من هنا
+ <p>Made with love ♡</p>
+</footer>
+
+<script>
+const weddingDate = new Date("2026-12-09T20:00:00").getTime();
+
+function updateCountdown() {
+ const now = Date.now();
+ const distance = weddingDate - now;
+
+ if (distance <= 0) {
+  document.querySelector(".countdown").innerHTML =
+   "<p style='grid-column:1/-1'>أجمل لحظاتنا بدأت ♡</p>";
+  return;
+ }
+
+ document.getElementById("days").textContent =
+  Math.floor(distance / 86400000);
+ document.getElementById("hours").textContent =
+  Math.floor((distance % 86400000) / 3600000);
+ document.getElementById("minutes").textContent =
+  Math.floor((distance % 3600000) / 60000);
+ document.getElementById("seconds").textContent =
+  Math.floor((distance % 60000) / 1000);
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+</script>
+</body>
+</html>
